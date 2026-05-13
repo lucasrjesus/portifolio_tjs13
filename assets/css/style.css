@@ -375,7 +375,7 @@ header{
     transition: 0.4s ease;
     backdrop-filter: blur(12px);
     min-height: 500px;
-    height: 100%; /* ADICIONADO: Força o card a preencher o swiper-slide */
+    height: 100%;
     display: flex;
     flex-direction: column;
     transform-style: preserve-3d;
@@ -435,7 +435,7 @@ header{
     color: var(--text-secondary);
     line-height: 1.8;
     margin-bottom: 2rem;
-    flex-grow: 1; /* ADICIONADO: Estica a descrição e empurra o resto pra baixo */
+    flex-grow: 1;
 }
 
 .project-tags{
@@ -466,7 +466,7 @@ header{
 ========================================= */
 
 .swiper-slide {
-    height: auto; /* ADICIONADO: Permite que todos os slides tenham a mesma altura */
+    height: auto;
 }
 
 .swiper-button-next,
@@ -574,6 +574,66 @@ footer{
     text-align: center;
     border-top: 1px solid rgba(255,255,255,0.05);
     color: var(--text-secondary);
+}
+
+/* =========================================
+   PÁGINA DE SUCESSO (OBRIGADO)
+========================================= */
+
+.success-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 8rem 2rem 2rem 2rem;
+}
+
+.success-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+}
+
+.success-card::before {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(124,58,237,0.15), transparent 70%);
+    top: -50px;
+    left: -50px;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.success-icon {
+    font-size: 4.5rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    animation: float 5s ease-in-out infinite;
+}
+
+.success-card h2 {
+    font-size: 2.5rem;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.success-card p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
 }
 
 /* =========================================
